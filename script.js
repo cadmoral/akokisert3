@@ -373,9 +373,9 @@ function updateSidePosters(screenId) {
   if (!leftImg || !rightImg) return;
 
   // On page 1, keep La Licorne and Arlequin Jongleur static as originally styled
-  const leftSrc = '/src/assets/images/la_licorne_mystique_1780943302738.png';
+  const leftSrc = '/assets/images/la_licorne_mystique_1780943302738.png';
   const leftText = 'LA LICORNE';
-  const rightSrc = '/src/assets/images/arlequin_forain_1781373712243.jpg';
+  const rightSrc = '/assets/images/arlequin_forain_1781373712243.jpg';
   const rightText = 'ARLEQUIN JONGLEUR';
 
   leftImg.src = leftSrc;
@@ -432,43 +432,43 @@ function updateRegistrationPosters(stepNum) {
   if (!leftImg || !rightImg) return;
 
   if (stepNum === 1) {
-    leftImg.src = '/src/assets/images/perroquet_auguste_1781380157472.jpg';
+    leftImg.src = '/assets/images/perroquet_auguste_1781380157472.jpg';
     leftImg.style.objectFit = 'cover';
     if (leftTitle) leftTitle.innerText = 'AUGUSTE LE PERROQUET';
     
-    rightImg.src = '/src/assets/images/perroquet_auguste_1781380157472.jpg';
+    rightImg.src = '/assets/images/perroquet_auguste_1781380157472.jpg';
     rightImg.style.objectFit = 'cover';
     if (rightTitle) rightTitle.innerText = 'AUGUSTE LE PERROQUET';
   } else if (stepNum === 2) {
-    leftImg.src = '/src/assets/images/circus_tent_colorful_1781449518052.jpg';
+    leftImg.src = '/assets/images/circus_tent_colorful_1781449518052.jpg';
     leftImg.style.objectFit = 'cover';
     if (leftTitle) leftTitle.innerText = 'LE GRAND CHAPITEAU';
 
-    rightImg.src = '/src/assets/images/chouette_savante_1781380128067.jpg';
+    rightImg.src = '/assets/images/chouette_savante_1781380128067.jpg';
     rightImg.style.objectFit = 'cover';
     if (rightTitle) rightTitle.innerText = 'LA CHOUETTE SAVANTE';
   } else if (stepNum === 3) {
-    leftImg.src = '/src/assets/images/carousel_horse_1781448617978.jpg';
+    leftImg.src = '/assets/images/carousel_horse_1781448617978.jpg';
     leftImg.style.objectFit = 'cover';
     if (leftTitle) leftTitle.innerText = 'LE DESTRIER FORAIN';
 
-    rightImg.src = '/src/assets/images/carousel_horse_1781448617978.jpg';
+    rightImg.src = '/assets/images/carousel_horse_1781448617978.jpg';
     rightImg.style.objectFit = 'cover';
     if (rightTitle) rightTitle.innerText = 'LE CHEVAL DU CARROUSEL';
   } else if (stepNum === 4) {
-    leftImg.src = '/src/assets/images/fortune_teller_machine_1781449537819.jpg';
+    leftImg.src = '/assets/images/fortune_teller_machine_1781449537819.jpg';
     leftImg.style.objectFit = 'cover';
     if (leftTitle) leftTitle.innerText = 'PRESTE DE LA FORTUNE';
 
-    rightImg.src = '/src/assets/images/magicien_forain_1781380142911.jpg';
+    rightImg.src = '/assets/images/magicien_forain_1781380142911.jpg';
     rightImg.style.objectFit = 'cover';
     if (rightTitle) rightTitle.innerText = 'LE MAGICIEN FORAIN';
   } else {
-    leftImg.src = '/src/assets/images/hot_air_balloon_1781449553779.jpg';
+    leftImg.src = '/assets/images/hot_air_balloon_1781449553779.jpg';
     leftImg.style.objectFit = 'cover';
     if (leftTitle) leftTitle.innerText = 'LA MONTGOLFIÈRE CÉLESTE';
 
-    rightImg.src = '/src/assets/images/arlequin_forain_1781373712243.jpg';
+    rightImg.src = '/assets/images/arlequin_forain_1781373712243.jpg';
     rightImg.style.objectFit = 'cover';
     if (rightTitle) rightTitle.innerText = "L'ARLEQUIN JONGLEUR";
   }
